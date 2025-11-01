@@ -1,0 +1,192 @@
+.action-button{
+    font-size: 15px;
+    font-weight: 400;
+    width: 200px;
+    padding:10px 0;
+}
+.biggest-font p{
+    font-size: 16px !important;
+}
+.bg-header {
+    background: linear-gradient(rgba(9, 30, 62, .7), rgba(9, 30, 62, .7)), url(../img/coach.png) top center no-repeat;
+    height: 60vh;
+    background-size: cover;
+}
+
+.formular select, .formular input , .formular checkbox , .formular .form-select { background-color: #ffffff; !important;}
+.formular .container-narrow{ max-width: 1040px; !important;}
+.formular { background-color: #ffffff; !important;}
+.formular .card{ border:1px solid #e9ecef; border-radius:.75rem;  !important;}
+.formular .card-header{ background:#fff; border-bottom:1px solid #eef1f4;  !important;}
+.formular .section-title{ font-weight:700; color:#0d6efd;  !important;}
+.formular .form-text{ color:#6c757d;  !important;}
+.formular .ts-wrapper .ts-control{ background:#fff; border-color:#ced4da;  !important;}
+.formular .ts-dropdown{ background:#fff; border-color:#ced4da;  !important;}
+.formular .ts-wrapper.multi.has-items .ts-control>div{ background:#e7f1ff; border-color:#cfe2ff; color:#0d6efd;  !important;}
+*{
+    text-decoration: none !important;
+}
+/* Glavni kontejner */
+.assessmentsTable .table-responsive {
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0,0,0,0.05);
+}
+
+/* Tabela */
+.assessmentsTable .table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Naslovi kolona */
+.assessmentsTable .table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 2px solid #dee2e6;
+}
+
+/* Ćelije */
+.assessmentsTable .table td {
+    padding: 8px 12px;
+    vertical-align: middle;
+    border-bottom: 1px solid #eee;
+}
+
+/* Hover efekat */
+.assessmentsTable .table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Širine kolona */
+.assessmentsTable th:nth-child(1),
+.assessmentsTable td:nth-child(1) { width: 60px; } /* ID */
+.assessmentsTable th:nth-child(2),
+.assessmentsTable td:nth-child(2),
+.assessmentsTable th:nth-child(3),
+.assessmentsTable td:nth-child(3) { width: 140px; } /* Name, Email */
+.assessmentsTable th:nth-child(4),
+.assessmentsTable td:nth-child(4) { width: 90px; } /* Gender */
+.assessmentsTable th:nth-child(5),
+.assessmentsTable td:nth-child(5),
+.assessmentsTable th:nth-child(6),
+.assessmentsTable td:nth-child(6) { width: 120px; } /* Dates */
+.assessmentsTable th:nth-child(7),
+.assessmentsTable td:nth-child(7),
+.assessmentsTable th:nth-child(8),
+.assessmentsTable td:nth-child(8) { width: 80px; } /* Height / Weight */
+
+.assessmentsTable th:nth-child(9),
+.assessmentsTable td:nth-child(9),
+.assessmentsTable th:nth-child(10),
+.assessmentsTable td:nth-child(10),
+.assessmentsTable th:nth-child(11),
+.assessmentsTable td:nth-child(11) { width: 180px; } /* Goals */
+.assessmentsTable th:nth-child(12),
+.assessmentsTable td:nth-child(12) { width: 120px; } /* Timeline */
+.assessmentsTable th:nth-child(13),
+.assessmentsTable td:nth-child(13) { width: 80px; } /* Days per week */
+
+.assessmentsTable th:nth-child(14),
+.assessmentsTable td:nth-child(14),
+.assessmentsTable th:nth-child(15),
+.assessmentsTable td:nth-child(15) { width: 180px; } /* Obstacles / Feelings */
+
+.assessmentsTable th:nth-child(16),
+.assessmentsTable td:nth-child(16),
+.assessmentsTable th:nth-child(17),
+.assessmentsTable td:nth-child(17),
+.assessmentsTable th:nth-child(18),
+.assessmentsTable td:nth-child(18),
+.assessmentsTable th:nth-child(19),
+.assessmentsTable td:nth-child(19) { width: 120px; } /* Exercise history */
+
+.assessmentsTable th:nth-child(20),
+.assessmentsTable td:nth-child(20),
+.assessmentsTable th:nth-child(21),
+.assessmentsTable td:nth-child(21) { width: 200px; } /* Activities, Interests */
+
+.assessmentsTable th:nth-child(22),
+.assessmentsTable td:nth-child(22) { width: 200px; } /* Day in Life */
+.assessmentsTable th:nth-child(23),
+.assessmentsTable td:nth-child(23),
+.assessmentsTable th:nth-child(24),
+.assessmentsTable td:nth-child(24),
+.assessmentsTable th:nth-child(25),
+.assessmentsTable td:nth-child(25) { width: 80px; text-align: center; } /* Ratings */
+.assessmentsTable th:nth-child(26),
+.assessmentsTable td:nth-child(26) { width: 120px; } /* Priority Support */
+
+.assessmentsTable th:nth-child(27),
+.assessmentsTable td:nth-child(27),
+.assessmentsTable th:nth-child(28),
+.assessmentsTable td:nth-child(28) { width: 200px; } /* Symptoms, Conditions */
+.assessmentsTable th:nth-child(29),
+.assessmentsTable td:nth-child(29),
+.assessmentsTable th:nth-child(30),
+.assessmentsTable td:nth-child(30),
+.assessmentsTable th:nth-child(31),
+.assessmentsTable td:nth-child(31) { width: 100px; text-align: center; } /* Yes/No fields */
+
+.assessmentsTable th:last-child,
+.assessmentsTable td:last-child {
+    width: 120px;
+    text-align: right;
+}
+
+/* Sticky header */
+.assessmentsTable .table-responsive thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: #fff;
+    box-shadow: inset 0 -1px 0 #dee2e6;
+}
+.assessmentsTable .table thead th {
+    background-color: #0d6efd; /* Bootstrap primary plava */
+    color: #fff; /* Beli tekst */
+    font-weight: 600;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: middle;
+    border-bottom: 2px solid #0a58ca; /* Tamniji border */
+}
+
+/* Naizmenično obojeni redovi */
+.assessmentsTable .table tbody tr:nth-child(odd) {
+    background-color: #ffffff; /* beli */
+}
+
+.assessmentsTable .table tbody tr:nth-child(even) {
+    background-color: #f8f9fa; /* svetlo siva */
+}
+
+/* Efekat prelaska miša */
+.assessmentsTable .table tbody tr:hover {
+    background-color: #e9f2ff; /* svetlo plava na hover */
+    transition: background-color 0.2s ease-in-out;
+}
+
+/* Ostatak strukture */
+.assessmentsTable .table td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #e1e1e1;
+    vertical-align: middle;
+}
+
+.assessmentsTable .table th:first-child,
+.assessmentsTable .table td:first-child {
+    border-left: none;
+}
+
+.assessmentsTable .table th:last-child,
+.assessmentsTable .table td:last-child {
+    border-right: none;
+}
